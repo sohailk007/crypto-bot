@@ -1,4 +1,4 @@
-# Crypto Trend Bot
+# Crypto Trading Bot
 
 A small trend-following bot for BTC, ETH and SOL perpetual futures on Delta Exchange India, written in TypeScript.
 
