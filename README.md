@@ -31,7 +31,14 @@ Limits of this test:
 - Funding costs and slippage are not included.
 - The rules were chosen on this same data, so real results may be worse.
 - About two out of three trades lose. The profit comes from a small number of long trends.
-- The backtest script is not in this repo yet.
+
+To repeat it on fresh data (the numbers will move a little as new candles are added):
+
+```
+npx tsx src/fetch-data.ts
+npx tsx src/fetch-15m.ts
+npx tsx src/backtest.ts
+```
 
 ## How it handles failures
 
@@ -89,6 +96,7 @@ Closed trades are saved in `data/demo/trades.csv`.
 | `src/run.ts` | Starts the bot and sends Telegram alerts |
 | `src/signal.ts` | Prints the current signals, places no orders |
 | `src/check.ts` | Connection test |
+| `src/backtest.ts` | The 5-year backtest, with fees |
 | `src/fetch-data.ts` | Downloads 5 years of 4h and daily candles |
 | `src/fetch-15m.ts` | Downloads 5 years of 15m candles |
 | `src/fetch-flow.ts` | Downloads 4h candles with taker buy volume |
